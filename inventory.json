@@ -1,0 +1,35 @@
+[
+  {
+    "id": "mtg-001",
+    "game": "Magic: The Gathering",
+    "name": "Sol Ring",
+    "set": "Commander Collection",
+    "condition": "NM",
+    "finish": "Normal",
+    "language": "EN",
+    "qty": 2,
+    "notes": "Clean edges"
+  },
+  {
+    "id": "fab-001",
+    "game": "Flesh and Blood",
+    "name": "Fyendal's Spring Tunic",
+    "set": "WTR",
+    "condition": "LP",
+    "finish": "Cold Foil",
+    "language": "EN",
+    "qty": 1,
+    "notes": "Minor corner wear"
+  },
+  {
+    "id": "rift-001",
+    "game": "Riftbound",
+    "name": "Example Card Name",
+    "set": "Base Set",
+    "condition": "NM",
+    "finish": "Normal",
+    "language": "EN",
+    "qty": 4,
+    "notes": "Placeholder item"
+  }
+]

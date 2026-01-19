@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TCG Inventory Catalog</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">🃏</div>
+      <div>
+        <div class="title">Your TCG Inventory</div>
+        <div class="subtitle">Magic • Flesh and Blood • Riftbound</div>
+      </div>
+    </div>
+
+    <a class="contact-pill" id="globalContact" href="#" target="_blank" rel="noreferrer">
+      Contact
+    </a>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Browse the inventory</h1>
+      <p>
+        This is a public catalog. To purchase, click <b>Contact to Buy</b> on any card.
+        Payment is handled offline.
+      </p>
+    </section>
+
+    <section class="controls">
+      <div class="control">
+        <label for="q">Search</label>
+        <input id="q" type="search" placeholder="Card name, set, language, notes..." />
+      </div>
+
+      <div class="control">
+        <label for="game">Game</label>
+        <select id="game">
+          <option value="">All</option>
+        </select>
+      </div>
+
+      <div class="control">
+        <label for="condition">Condition</label>
+        <select id="condition">
+          <option value="">All</option>
+          <option>NM</option>
+          <option>LP</option>
+          <option>MP</option>
+          <option>HP</option>
+          <option>Damaged</option>
+        </select>
+      </div>
+
+      <div class="control">
+        <label for="finish">Finish</label>
+        <select id="finish">
+          <option value="">All</option>
+          <option>Normal</option>
+          <option>Foil</option>
+          <option>Cold Foil</option>
+          <option>Etched</option>
+        </select>
+      </div>
+
+      <div class="control">
+        <label for="sort">Sort</label>
+        <select id="sort">
+          <option value="name-asc">Name (A–Z)</option>
+          <option value="name-desc">Name (Z–A)</option>
+          <option value="qty-desc">Quantity (High–Low)</option>
+          <option value="qty-asc">Quantity (Low–High)</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="meta">
+      <div id="resultsCount">Loading…</div>
+      <button class="btn ghost" id="clear">Clear filters</button>
+    </section>
+
+    <section id="grid" class="grid"></section>
+
+    <footer class="footer">
+      <div class="footer-note">
+        © <span id="year"></span> Your TCG Inventory • Catalog-only (offline purchases)
+      </div>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
